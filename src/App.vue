@@ -197,8 +197,13 @@ const closeMenu = () => {
           <div class="about-grid">
             <div class="about-image">
               <div class="profile-placeholder">
-                <img
+                <!-- <img
                   src="/images/profile.jpg"
+                  alt="My Profile"
+                  class="profile-image"
+                /> -->
+                <img
+                  :src="`${import.meta.env.BASE_URL}images/profile.jpg`"
                   alt="My Profile"
                   class="profile-image"
                 />
