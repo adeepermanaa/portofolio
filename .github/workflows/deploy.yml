@@ -37,11 +37,19 @@ jobs:
       - name: Build project
         run: npm run build
 
+      - name: Verify build output
+        run: |
+          echo "=== DIST CONTENT ==="
+          find dist -maxdepth 3 -type f
+          echo "=== GENERATED HTML ==="
+          cat dist/index.html
+          echo "=== ASSET REFERENCES ==="
+          grep -oE '(src|href)="[^"]+"' dist/index.html
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
-
   deploy:
     needs: build
     runs-on: ubuntu-latest
