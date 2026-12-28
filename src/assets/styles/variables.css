@@ -1,0 +1,27 @@
+:root {
+    /* Background */
+    --bg-primary: #080B14;
+    --bg-secondary: #101625;
+    --bg-card: #171F32;
+
+    /* Text */
+    --text-primary: #F1F5F9;
+    --text-secondary: #94A3B8;
+
+    /* Accent */
+    --accent: #8B5CF6;
+    --accent-secondary: #22D3EE;
+
+    /* Border */
+    --border: rgba(148, 163, 184, 0.12);
+
+    /* Effects */
+    --glow-purple: rgba(139, 92, 246, 0.25);
+    --glow-cyan: rgba(34, 211, 238, 0.15);
+
+    /* Layout */
+    --radius: 16px;
+    --container: 1120px;
+
+    color-scheme: dark;
+}
